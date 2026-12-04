@@ -32,12 +32,6 @@ AZ-104/
 2. Read its README for the objective, environment, implementation notes, and evidence.
 3. Use the included topology or image assets alongside the relevant documentation.
 
-## Notes
-
-- The individual project READMEs are retained from their source repositories to preserve their original explanations and evidence references.
-- The enterprise networking topology SVG and the generated PNG asset are included as repository files.
-- The Cisco Packet Tracer / CCNA **Enterprise-Network-Simulation** project remains separate from this Azure portfolio.
-
 ## Author
 
 **Khaled Ashraf**  
